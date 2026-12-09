@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Model weights (downloaded by ultralytics on first run)
+*.pt
+*.onnx
+*.hef
+
+# Camera footage and raw photos: keep local, never commit
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.h264
+*.dav
+footage/
+recordings/
+frames/
+raw/
+Whaleback_Chairlift_18_Images/
+**/annotated/
+
+# Daily count output from the device
+output/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

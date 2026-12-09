@@ -1,0 +1,127 @@
+image,condition,truth,whole_frame,seat_zone,seat_zone_capped,correct,confidences
+Set_1/01_two_adults.png,original,2,3,2,2,1,0.9 0.88
+Set_1/01_two_adults.png,dark,2,4,2,2,1,0.87 0.85
+Set_1/01_two_adults.png,motion_blur,2,3,2,2,1,0.88 0.87
+Set_1/01_two_adults.png,jpeg_q15,2,3,2,2,1,0.89 0.87
+Set_1/01_two_adults.png,small_25pct,2,3,2,2,1,0.9 0.87
+Set_1/01_two_adults.png,snow,2,3,2,2,1,0.85 0.75
+Set_1/01_two_adults.png,small_dark_blur,2,3,2,2,1,0.83 0.81
+Set_1/02_one_adult.png,original,1,3,1,1,1,0.88
+Set_1/02_one_adult.png,dark,1,3,1,1,1,0.84
+Set_1/02_one_adult.png,motion_blur,1,2,1,1,1,0.85
+Set_1/02_one_adult.png,jpeg_q15,1,2,1,1,1,0.86
+Set_1/02_one_adult.png,small_25pct,1,2,1,1,1,0.88
+Set_1/02_one_adult.png,snow,1,2,1,1,1,0.76
+Set_1/02_one_adult.png,small_dark_blur,1,2,1,1,1,0.88
+Set_1/03_adult_and_child.png,original,2,3,2,2,1,0.89 0.86
+Set_1/03_adult_and_child.png,dark,2,4,2,2,1,0.8 0.73
+Set_1/03_adult_and_child.png,motion_blur,2,3,2,2,1,0.78 0.73
+Set_1/03_adult_and_child.png,jpeg_q15,2,3,2,2,1,0.87 0.82
+Set_1/03_adult_and_child.png,small_25pct,2,3,2,2,1,0.89 0.86
+Set_1/03_adult_and_child.png,snow,2,4,2,2,1,0.73 0.71
+Set_1/03_adult_and_child.png,small_dark_blur,2,3,2,2,1,0.82 0.51
+Set_1/04_two_children.png,original,2,3,2,2,1,0.87 0.78
+Set_1/04_two_children.png,dark,2,3,2,2,1,0.88 0.83
+Set_1/04_two_children.png,motion_blur,2,2,1,1,0,0.75
+Set_1/04_two_children.png,jpeg_q15,2,3,2,2,1,0.8 0.79
+Set_1/04_two_children.png,small_25pct,2,3,2,2,1,0.79 0.77
+Set_1/04_two_children.png,snow,2,3,2,2,1,0.81 0.81
+Set_1/04_two_children.png,small_dark_blur,2,3,2,2,1,0.82 0.8
+Set_1/05_one_child.png,original,1,2,1,1,1,0.78
+Set_1/05_one_child.png,dark,1,3,1,1,1,0.75
+Set_1/05_one_child.png,motion_blur,1,2,1,1,1,0.68
+Set_1/05_one_child.png,jpeg_q15,1,3,1,1,1,0.76
+Set_1/05_one_child.png,small_25pct,1,2,1,1,1,0.79
+Set_1/05_one_child.png,snow,1,3,1,1,1,0.81
+Set_1/05_one_child.png,small_dark_blur,1,2,1,1,1,0.72
+Set_1/06_empty_chair.png,original,0,2,0,0,1,
+Set_1/06_empty_chair.png,dark,0,2,0,0,1,
+Set_1/06_empty_chair.png,motion_blur,0,1,0,0,1,
+Set_1/06_empty_chair.png,jpeg_q15,0,2,0,0,1,
+Set_1/06_empty_chair.png,small_25pct,0,1,0,0,1,
+Set_1/06_empty_chair.png,snow,0,2,0,0,1,
+Set_1/06_empty_chair.png,small_dark_blur,0,1,0,0,1,
+Set_2/01_two_adults.png,original,2,4,2,2,1,0.9 0.89
+Set_2/01_two_adults.png,dark,2,4,2,2,1,0.88 0.86
+Set_2/01_two_adults.png,motion_blur,2,3,2,2,1,0.85 0.73
+Set_2/01_two_adults.png,jpeg_q15,2,4,2,2,1,0.88 0.87
+Set_2/01_two_adults.png,small_25pct,2,4,2,2,1,0.89 0.89
+Set_2/01_two_adults.png,snow,2,4,2,2,1,0.85 0.84
+Set_2/01_two_adults.png,small_dark_blur,2,3,2,2,1,0.81 0.75
+Set_2/02_one_adult.png,original,1,2,1,1,1,0.86
+Set_2/02_one_adult.png,dark,1,2,1,1,1,0.84
+Set_2/02_one_adult.png,motion_blur,1,2,1,1,1,0.88
+Set_2/02_one_adult.png,jpeg_q15,1,2,1,1,1,0.85
+Set_2/02_one_adult.png,small_25pct,1,2,1,1,1,0.86
+Set_2/02_one_adult.png,snow,1,2,1,1,1,0.81
+Set_2/02_one_adult.png,small_dark_blur,1,2,1,1,1,0.79
+Set_2/03_adult_and_child.png,original,2,4,2,2,1,0.88 0.83
+Set_2/03_adult_and_child.png,dark,2,3,2,2,1,0.81 0.74
+Set_2/03_adult_and_child.png,motion_blur,2,3,2,2,1,0.84 0.51
+Set_2/03_adult_and_child.png,jpeg_q15,2,4,2,2,1,0.85 0.82
+Set_2/03_adult_and_child.png,small_25pct,2,3,2,2,1,0.88 0.83
+Set_2/03_adult_and_child.png,snow,2,4,2,2,1,0.72 0.68
+Set_2/03_adult_and_child.png,small_dark_blur,2,3,2,2,1,0.75 0.63
+Set_2/04_two_children.png,original,2,4,2,2,1,0.86 0.83
+Set_2/04_two_children.png,dark,2,4,2,2,1,0.84 0.82
+Set_2/04_two_children.png,motion_blur,2,3,2,2,1,0.83 0.64
+Set_2/04_two_children.png,jpeg_q15,2,3,2,2,1,0.84 0.76
+Set_2/04_two_children.png,small_25pct,2,4,2,2,1,0.88 0.84
+Set_2/04_two_children.png,snow,2,4,2,2,1,0.85 0.81
+Set_2/04_two_children.png,small_dark_blur,2,3,2,2,1,0.82 0.73
+Set_2/05_one_child.png,original,1,4,1,1,1,0.84
+Set_2/05_one_child.png,dark,1,3,1,1,1,0.81
+Set_2/05_one_child.png,motion_blur,1,1,0,0,0,
+Set_2/05_one_child.png,jpeg_q15,1,3,1,1,1,0.79
+Set_2/05_one_child.png,small_25pct,1,3,1,1,1,0.83
+Set_2/05_one_child.png,snow,1,3,1,1,1,0.73
+Set_2/05_one_child.png,small_dark_blur,1,2,1,1,1,0.78
+Set_2/06_empty_chair.png,original,0,2,0,0,1,
+Set_2/06_empty_chair.png,dark,0,1,0,0,1,
+Set_2/06_empty_chair.png,motion_blur,0,1,0,0,1,
+Set_2/06_empty_chair.png,jpeg_q15,0,1,0,0,1,
+Set_2/06_empty_chair.png,small_25pct,0,1,0,0,1,
+Set_2/06_empty_chair.png,snow,0,1,0,0,1,
+Set_2/06_empty_chair.png,small_dark_blur,0,1,0,0,1,
+Set_3/01_two_adults.png,original,2,4,2,2,1,0.88 0.88
+Set_3/01_two_adults.png,dark,2,4,2,2,1,0.85 0.83
+Set_3/01_two_adults.png,motion_blur,2,3,2,2,1,0.86 0.85
+Set_3/01_two_adults.png,jpeg_q15,2,4,2,2,1,0.87 0.85
+Set_3/01_two_adults.png,small_25pct,2,3,2,2,1,0.88 0.87
+Set_3/01_two_adults.png,snow,2,3,2,2,1,0.85 0.83
+Set_3/01_two_adults.png,small_dark_blur,2,3,2,2,1,0.78 0.77
+Set_3/02_one_adult.png,original,1,3,1,1,1,0.88
+Set_3/02_one_adult.png,dark,1,2,1,1,1,0.87
+Set_3/02_one_adult.png,motion_blur,1,2,1,1,1,0.84
+Set_3/02_one_adult.png,jpeg_q15,1,2,1,1,1,0.88
+Set_3/02_one_adult.png,small_25pct,1,2,1,1,1,0.88
+Set_3/02_one_adult.png,snow,1,2,1,1,1,0.87
+Set_3/02_one_adult.png,small_dark_blur,1,2,1,1,1,0.82
+Set_3/03_adult_and_child.png,original,2,3,2,2,1,0.87 0.87
+Set_3/03_adult_and_child.png,dark,2,3,2,2,1,0.86 0.84
+Set_3/03_adult_and_child.png,motion_blur,2,3,2,2,1,0.89 0.59
+Set_3/03_adult_and_child.png,jpeg_q15,2,3,2,2,1,0.87 0.87
+Set_3/03_adult_and_child.png,small_25pct,2,3,2,2,1,0.87 0.86
+Set_3/03_adult_and_child.png,snow,2,3,2,2,1,0.85 0.77
+Set_3/03_adult_and_child.png,small_dark_blur,2,3,2,2,1,0.79 0.77
+Set_3/04_two_children.png,original,2,5,2,2,1,0.86 0.81
+Set_3/04_two_children.png,dark,2,3,2,2,1,0.83 0.82
+Set_3/04_two_children.png,motion_blur,2,3,2,2,1,0.75 0.71
+Set_3/04_two_children.png,jpeg_q15,2,4,2,2,1,0.84 0.81
+Set_3/04_two_children.png,small_25pct,2,3,2,2,1,0.85 0.67
+Set_3/04_two_children.png,snow,2,5,2,2,1,0.82 0.65
+Set_3/04_two_children.png,small_dark_blur,2,3,2,2,1,0.85 0.85
+Set_3/05_one_child.png,original,1,3,1,1,1,0.85
+Set_3/05_one_child.png,dark,1,2,1,1,1,0.82
+Set_3/05_one_child.png,motion_blur,1,2,1,1,1,0.51
+Set_3/05_one_child.png,jpeg_q15,1,2,1,1,1,0.84
+Set_3/05_one_child.png,small_25pct,1,2,1,1,1,0.85
+Set_3/05_one_child.png,snow,1,3,1,1,1,0.8
+Set_3/05_one_child.png,small_dark_blur,1,1,0,0,0,
+Set_3/06_empty_chair.png,original,0,2,0,0,1,
+Set_3/06_empty_chair.png,dark,0,1,0,0,1,
+Set_3/06_empty_chair.png,motion_blur,0,1,0,0,1,
+Set_3/06_empty_chair.png,jpeg_q15,0,1,0,0,1,
+Set_3/06_empty_chair.png,small_25pct,0,1,0,0,1,
+Set_3/06_empty_chair.png,snow,0,2,0,0,1,
+Set_3/06_empty_chair.png,small_dark_blur,0,1,0,0,1,
