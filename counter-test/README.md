@@ -37,5 +37,5 @@
 
 ## Re-running
 `pip install ultralytics opencv-python-headless`, then
-`python scripts/run_test.py <path to Whaleback_Chairlift_18_Images> <out_dir> yolo11s.pt`
+`python scripts/run_test.py images <out_dir> yolo11s.pt` (run from `counter-test/`; the photos in `images/` are synthetic)
 Outputs: `results.csv` (one row per image x condition) and `annotated/` (green = counted, red = ignored; originals plus every miss).

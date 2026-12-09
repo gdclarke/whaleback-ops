@@ -11,10 +11,10 @@ The first pilot is a rider counter for the double chairlift: an Amcrest IP camer
 | `docs/product-brief.md` | Product brief for the whole counter project |
 | `docs/chairlift-counter-prd-v0.1.md` | PRD for the chairlift rider counter, v0.1 |
 | `docs/chairlift-counter-execution-plan.md` | Build plan, starting with the few-frame counting experiment |
-| `counter-test/` | Photo smoke test (2026-12-09): YOLO11n/11s plus a seat zone counted 18 of 18 staged chair photos. See its README for results, caveats and how to re-run. |
+| `counter-test/` | Photo smoke test (2026-12-09): YOLO11n/11s plus a seat zone counted 18 of 18 staged chair photos. See its README for results, caveats and how to re-run. The 18 test photos (`counter-test/images/`) are synthetic. |
 
 The docs are Markdown exports of the Claude Docs where they are edited. If they change there, re-export and commit.
 
 ## Privacy
 
-Don't commit raw camera footage or photos of identifiable people. Keep them local (see `.gitignore`); commit code, configs, counts and summaries.
+Don't commit real camera footage or real photos of identifiable people. Keep them local (see `.gitignore`); commit code, configs, counts and summaries. The synthetic test photos are the exception.

@@ -13,7 +13,7 @@ venv/
 *.onnx
 *.hef
 
-# Camera footage and raw photos: keep local, never commit
+# Real camera footage and raw photos: keep local, never commit
 *.mp4
 *.mkv
 *.avi
@@ -24,8 +24,6 @@ footage/
 recordings/
 frames/
 raw/
-Whaleback_Chairlift_18_Images/
-**/annotated/
 
 # Daily count output from the device
 output/
